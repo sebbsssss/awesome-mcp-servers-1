@@ -353,6 +353,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[clj-kondo-MCP](https://github.com/Bigsy/clj-kondo-MCP)** - Clojure linter
 - **[Clojars](https://github.com/Bigsy/Clojars-MCP-Server)** - Obtains latest dependency details for Clojure libraries.
 - **[clojure-mcp](https://github.com/bhauman/clojure-mcp)** - Clojure development tools, direct access to the running program via REPL.
+- **[Clude](https://github.com/sebbsssss/cluude-bot)** - Portable agent memory anchored on Solana. Local SQLite + vector recall, ed25519-signed records, optional on-chain memo commits, and export to the open [MemoryPack](https://github.com/sebbsssss/cluude-bot/blob/main/docs/memorypack.md) format so memory moves between providers. Zero-config via `npx @clude/sdk setup`.
 - **[CockroachDB](https://github.com/amineelkouhen/mcp-cockroachdb)** - A Model Context Protocol server for managing, monitoring, and querying data in [CockroachDB](https://cockroachlabs.com).
 - **[Codesys-mcp-toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit)** - A Model Context Protocol (MCP) server for CODESYS V3 programming environments.
 - **[CoinCap](https://github.com/QuantGeekDev/coincap-mcp)** - A MCP server that provides real-time cryptocurrency market data through CoinCap's public API without requiring authentication
